@@ -1,0 +1,11 @@
+teacherEmail,teacherName,studentEmail,studentName,classCode,classname,subjectCode,subjectName,toDelete
+teacher1@gmail.com,Teacher 1,commonstudent1@gmail.com,Common Student 1,P1-1,P1 Integrity,MATHS,Mathematics,0
+teacher1@gmail.com,Teacher 1,commonstudent2@gmail.com,Common Student 2,P1-1,P1 Integrity,MATHS,Mathematics,0
+teacher1@gmail.com,Teacher 1,commonstudent3@gmail.com,Common Student 3,P1-1,P1 Integrity,MATHS,Mathematics,1
+teacher1@gmail.com,Teacher 2,commonstudent1@gmail.com,Common Student 2,P1-1,P1 Integrity,MATHS,Mathematics,0
+teacher1@gmail.com,Teacher 5,commonstudent1@gmail.com,Common Student 3,P1-1,P1 Integrity,MATHS,Mathematics,0
+teacher1@gmail.com,Teacher 4,commonstudent1@gmail.com,Common Student 5,P1-1,P1 Integrity,MATHS,Mathematics,0
+teacher1@gmail.com,Teacher 6,commonstudent1@gmail.com,Common Student 5,P1-1,P1 Integrity,MATHS,Mathematics,0
+teacher2@gmail.com,Teacher 7,commonstudent4@gmail.com,Common Student 6,P1-1,P1 Integrity,MATHS,Mathematics,1
+teacher3@gmail.com,Teacher 8,commonstudent5@gmail.com,Common Student 7,P1-1,P1 Integrity,MATHS,Mathematics,0
+teacher5@gmail.com,Teacher 9,commonstudent1@gmail.com,Common Student 5,P1-1,P1 Integrity,MATHS,Mathematics,0
